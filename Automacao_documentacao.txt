@@ -1,0 +1,7 @@
+Comando para abrir um navegador padrão para a automação
+& "C:\Program Files\Google\Chrome\Application\chrome.exe" `
+  --remote-debugging-port=9222 `
+  --user-data-dir="C:\Users\PJF\Desktop\AUTOMACAO_CORE\chrome_profile" `
+  "https://core.saude.mg.gov.br/""
+
+Após logar rodar através do automacao.py

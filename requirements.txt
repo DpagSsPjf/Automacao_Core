@@ -1,0 +1,10 @@
+
+# Automação do navegador
+selenium
+
+# Manipulação de arquivos Excel
+openpyxl
+pandas
+
+# Visualização e gráficos
+matplotlib

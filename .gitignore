@@ -1,0 +1,29 @@
+# Perfil do Chrome utilizado pelo Selenium
+chrome_profile/
+
+# Arquivos baixados
+downloads/
+
+# Logs da automação
+logs/
+
+# Ambiente virtual Python
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+#Backups do bd
+backups/
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Relatórios baixados
+downloads/solicitacoes/
+downloads/bloqueio_leito/
+downloads/bloqueio_leitos/
+downloads/contestacoes/
